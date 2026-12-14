@@ -2,7 +2,7 @@
 
 **品牌 IP 与动效设计师** · 自己设计 IP 角色，再用 AI 把它们做成小游戏、宣传 PV 和陪伴应用。
 
-作品集：[xiangzi.apiaoqzh.site/explore](https://xiangzi.apiaoqzh.site/explore/) · 邮箱：xuqingluo795@gmail.com
+作品网站：[xiangzi.apiaoqzh.site/explore](https://xiangzi.apiaoqzh.site/explore/) · 邮箱：xuqingluo795@gmail.com
 
 ### 代表项目
 
